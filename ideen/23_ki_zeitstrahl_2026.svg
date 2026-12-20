@@ -1,0 +1,176 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" width="1920" height="1080" role="img" aria-labelledby="t d" font-family="Inter, Helvetica, Arial, sans-serif">
+<title id="t">Das KI-Jahr 2026 nach Anbietern</title>
+<desc id="d">Zeitstrahl Januar bis Dezember 2026. OpenClaw: Name „OpenClaw“ (29.01.), Gründer geht zu OpenAI (14.02.), Stiftung (08.07.), OpenClaw 2.0 (30.08.). OpenAI: Codex-App (02.02.), Aus für Sora (24.03.), GPT-5.5 (23.04.), Hugging-Face-Vorfall (21.07.), GPT-6 (03.09.), Dots (29.09.), GPT-6.3 (11.12.), Skydive (14.12.). Anthropic: Cowork (12.01.), Opus 4.6 (05.02.), Mythos (zurückgehalten) (07.04.), Fable 5 (09.06.), US-Sperre bis 1.7. (12.06.), Opus 5.5 (22.09.), Börsengang (19.11.), Duet (10.12.). Google: Gemini 3.1 Pro (19.02.), Gemma 4 (02.04.), Gemini Spark (19.05.), Gemini 4 Argon (13.10.), Gemini Helium (18.12.). Meta · xAI: SpaceX kauft xAI (02.02.), Muse Spark (08.04.), SpaceX-Börsengang (12.06.), Muse Glimmer (10.08.), Grok 4.7 (21.09.), Muse Spark Open (15.10.). Apple · Microsoft · Nvidia · Amazon: Apple setzt auf Gemini (12.01.), Microsoft MAI (02.06.), Nvidia will Hugging Face (02.09.), Siri AI (Beta) (14.09.), Amazon Ergo (01.12.). DeepSeek: DeepSeek V4 (24.04.), DeepSeek Harness (13.08.), V4.1 Flash (10.09.), V4.1-Update (14.12.). Weitere aus China: GLM-5 (12.02.), Kimi K3 (27.07.), Kimi K3.1 Pro (02.11.), Qwen4 (04.12.). Europa: Mistral Small 4 (16.03.), Cohere will Aleph Alpha (24.04.), Mistral: 3 Mrd. € (08.09.), Mistral Large 4 (29.10.), Mistral 5 (17.12.). Regeln &amp; Risiken: Unsichere Agenten-Skills (05.02.), EU verschiebt Hochrisiko-Regeln (27.07.), Kennzeichnungspflicht (02.08.).</desc>
+<rect width="1920" height="1080" fill="#1A1A1A"/>
+<text x="24.0" y="50.0" font-size="36" fill="#FFFFFF" font-weight="700" text-anchor="start">Das KI-Jahr 2026</text>
+<circle cx="33.0" cy="84" r="6.5" fill="#3987e5"/>
+<text x="50.0" y="90.0" font-size="18" fill="#B8B8B8" font-weight="400" text-anchor="start">Modell, geschlossen</text>
+<rect x="263.2" y="77.5" width="13.0" height="13.0" rx="2" fill="#199e70"/>
+<text x="286.7" y="90.0" font-size="18" fill="#B8B8B8" font-weight="400" text-anchor="start">Modell mit offenen Gewichten</text>
+<path d="M590.1 75.5L598.6 84L590.1 92.5L581.6 84Z" fill="#d95926"/>
+<text x="607.1" y="90.0" font-size="18" fill="#B8B8B8" font-weight="400" text-anchor="start">Agent oder Harness</text>
+<path d="M817.5 76.5L825.0 90.5L810.0 90.5Z" fill="#9A9A9A"/>
+<text x="834.5" y="90.0" font-size="18" fill="#B8B8B8" font-weight="400" text-anchor="start">Sonstiges Ereignis</text>
+<circle cx="1047.9" cy="84" r="12" fill="none" stroke="#FFFFFF" stroke-width="2"/>
+<text x="1069.9" y="90.0" font-size="18" fill="#B8B8B8" font-weight="400" text-anchor="start">Wendepunkt des Jahres</text>
+<rect x="238.0" y="118" width="374.2" height="44" rx="4" fill="#2B2B2B"/>
+<text x="425.1" y="147.0" font-size="19" fill="#FFFFFF" font-weight="700" text-anchor="middle">1 · Agenten für alle</text>
+<rect x="616.2" y="118" width="479.3" height="44" rx="4" fill="#2B2B2B"/>
+<text x="855.9" y="147.0" font-size="19" fill="#FFFFFF" font-weight="700" text-anchor="middle">2 · Zu mächtig?</text>
+<rect x="1099.6" y="118" width="256.6" height="44" rx="4" fill="#2B2B2B"/>
+<text x="1227.8" y="147.0" font-size="19" fill="#FFFFFF" font-weight="700" text-anchor="middle">3 · Die offene Welle</text>
+<rect x="1360.1" y="118" width="407.9" height="44" rx="4" fill="#2B2B2B"/>
+<text x="1564.1" y="147.0" font-size="19" fill="#FFFFFF" font-weight="700" text-anchor="middle">4 · Assistenten legen von selbst los</text>
+<line x1="236.0" x2="236.0" y1="172" y2="1018" stroke="#333333"/>
+<text x="244.0" y="198.0" font-size="18" fill="#B8B8B8" font-weight="400" text-anchor="start">Jan</text>
+<line x1="366.3" x2="366.3" y1="172" y2="1018" stroke="#333333"/>
+<text x="374.3" y="198.0" font-size="18" fill="#B8B8B8" font-weight="400" text-anchor="start">Feb</text>
+<line x1="484.0" x2="484.0" y1="172" y2="1018" stroke="#333333"/>
+<text x="492.0" y="198.0" font-size="18" fill="#B8B8B8" font-weight="400" text-anchor="start">Mär</text>
+<line x1="614.2" x2="614.2" y1="172" y2="1018" stroke="#333333"/>
+<text x="622.2" y="198.0" font-size="18" fill="#B8B8B8" font-weight="400" text-anchor="start">Apr</text>
+<line x1="740.3" x2="740.3" y1="172" y2="1018" stroke="#333333"/>
+<text x="748.3" y="198.0" font-size="18" fill="#B8B8B8" font-weight="400" text-anchor="start">Mai</text>
+<line x1="870.6" x2="870.6" y1="172" y2="1018" stroke="#333333"/>
+<text x="878.6" y="198.0" font-size="18" fill="#B8B8B8" font-weight="400" text-anchor="start">Jun</text>
+<line x1="996.7" x2="996.7" y1="172" y2="1018" stroke="#333333"/>
+<text x="1004.7" y="198.0" font-size="18" fill="#B8B8B8" font-weight="400" text-anchor="start">Jul</text>
+<line x1="1127.0" x2="1127.0" y1="172" y2="1018" stroke="#333333"/>
+<text x="1135.0" y="198.0" font-size="18" fill="#B8B8B8" font-weight="400" text-anchor="start">Aug</text>
+<line x1="1257.3" x2="1257.3" y1="172" y2="1018" stroke="#333333"/>
+<text x="1265.3" y="198.0" font-size="18" fill="#B8B8B8" font-weight="400" text-anchor="start">Sep</text>
+<line x1="1383.3" x2="1383.3" y1="172" y2="1018" stroke="#333333"/>
+<text x="1391.3" y="198.0" font-size="18" fill="#B8B8B8" font-weight="400" text-anchor="start">Okt</text>
+<line x1="1513.6" x2="1513.6" y1="172" y2="1018" stroke="#333333"/>
+<text x="1521.6" y="198.0" font-size="18" fill="#B8B8B8" font-weight="400" text-anchor="start">Nov</text>
+<line x1="1639.7" x2="1639.7" y1="172" y2="1018" stroke="#333333"/>
+<text x="1647.7" y="198.0" font-size="18" fill="#B8B8B8" font-weight="400" text-anchor="start">Dez</text>
+<line x1="24" x2="1896" y1="218" y2="218" stroke="#333333"/>
+<line x1="24" x2="1896" y1="298" y2="298" stroke="#333333"/>
+<text x="24.0" y="264.0" font-size="20" fill="#FFFFFF" font-weight="700" text-anchor="start">OpenClaw</text>
+<path d="M353.7 234.5L363.7 244.5L353.7 254.5L343.7 244.5Z" fill="#d95926"/><circle cx="353.7" cy="244.5" r="14" fill="none" stroke="#FFFFFF" stroke-width="2"/>
+<text x="373.7" y="250.5" font-size="17" fill="#FFFFFF" font-weight="700" text-anchor="start">Name „OpenClaw“</text>
+<path d="M420.9 264.0L428.4 278.0L413.4 278.0Z" fill="#9A9A9A"/>
+<text x="434.9" y="277.5" font-size="17" fill="#FFFFFF" font-weight="400" text-anchor="start">Gründer geht zu OpenAI</text>
+<path d="M1026.1 237.0L1033.6 251.0L1018.6 251.0Z" fill="#9A9A9A"/>
+<text x="1040.1" y="250.5" font-size="17" fill="#FFFFFF" font-weight="400" text-anchor="start">Stiftung</text>
+<path d="M1248.9 236.0L1257.4 244.5L1248.9 253.0L1240.4 244.5Z" fill="#d95926"/>
+<text x="1262.9" y="250.5" font-size="17" fill="#FFFFFF" font-weight="400" text-anchor="start">OpenClaw 2.0</text>
+<line x1="24" x2="1896" y1="378" y2="378" stroke="#333333"/>
+<text x="24.0" y="344.0" font-size="20" fill="#FFFFFF" font-weight="700" text-anchor="start">OpenAI</text>
+<path d="M370.5 316.0L379.0 324.5L370.5 333.0L362.0 324.5Z" fill="#d95926"/>
+<text x="384.5" y="330.5" font-size="17" fill="#FFFFFF" font-weight="400" text-anchor="start">Codex-App</text>
+<path d="M580.6 317.0L588.1 331.0L573.1 331.0Z" fill="#9A9A9A"/>
+<text x="594.6" y="330.5" font-size="17" fill="#FFFFFF" font-weight="400" text-anchor="start">Aus für Sora</text>
+<circle cx="706.7" cy="351.5" r="6.5" fill="#3987e5"/>
+<text x="720.7" y="357.5" font-size="17" fill="#FFFFFF" font-weight="400" text-anchor="start">GPT-5.5</text>
+<path d="M1080.8 315.5L1089.8 332.5L1071.8 332.5Z" fill="#9A9A9A"/><circle cx="1080.8" cy="324.5" r="14" fill="none" stroke="#FFFFFF" stroke-width="2"/>
+<text x="1100.8" y="330.5" font-size="17" fill="#FFFFFF" font-weight="700" text-anchor="start">Hugging-Face-Vorfall</text>
+<circle cx="1265.7" cy="351.5" r="6.5" fill="#3987e5"/>
+<text x="1279.7" y="357.5" font-size="17" fill="#FFFFFF" font-weight="400" text-anchor="start">GPT-6</text>
+<path d="M1374.9 314.5L1384.9 324.5L1374.9 334.5L1364.9 324.5Z" fill="#d95926"/><circle cx="1374.9" cy="324.5" r="14" fill="none" stroke="#FFFFFF" stroke-width="2"/>
+<text x="1394.9" y="330.5" font-size="17" fill="#FFFFFF" font-weight="700" text-anchor="start">Dots</text>
+<circle cx="1681.7" cy="324.5" r="6.5" fill="#3987e5"/>
+<text x="1695.7" y="330.5" font-size="17" fill="#FFFFFF" font-weight="400" text-anchor="start">GPT-6.3</text>
+<path d="M1694.4 343.0L1702.9 351.5L1694.4 360.0L1685.9 351.5Z" fill="#d95926"/>
+<text x="1708.4" y="357.5" font-size="17" fill="#FFFFFF" font-weight="400" text-anchor="start">Skydive</text>
+<line x1="24" x2="1896" y1="458" y2="458" stroke="#333333"/>
+<text x="24.0" y="424.0" font-size="20" fill="#FFFFFF" font-weight="700" text-anchor="start">Anthropic</text>
+<path d="M282.2 396.0L290.7 404.5L282.2 413.0L273.7 404.5Z" fill="#d95926"/>
+<text x="296.2" y="410.5" font-size="17" fill="#FFFFFF" font-weight="400" text-anchor="start">Cowork</text>
+<circle cx="383.1" cy="404.5" r="6.5" fill="#3987e5"/>
+<text x="397.1" y="410.5" font-size="17" fill="#FFFFFF" font-weight="400" text-anchor="start">Opus 4.6</text>
+<circle cx="639.5" cy="404.5" r="8" fill="#3987e5"/><circle cx="639.5" cy="404.5" r="14" fill="none" stroke="#FFFFFF" stroke-width="2"/>
+<text x="659.5" y="410.5" font-size="17" fill="#FFFFFF" font-weight="700" text-anchor="start">Mythos (zurückgehalten)</text>
+<circle cx="904.2" cy="404.5" r="6.5" fill="#3987e5"/>
+<text x="918.2" y="410.5" font-size="17" fill="#FFFFFF" font-weight="400" text-anchor="start">Fable 5</text>
+<path d="M916.8 422.5L925.8 439.5L907.8 439.5Z" fill="#9A9A9A"/><circle cx="916.8" cy="431.5" r="14" fill="none" stroke="#FFFFFF" stroke-width="2"/>
+<text x="936.8" y="437.5" font-size="17" fill="#FFFFFF" font-weight="700" text-anchor="start">US-Sperre bis 1.7.</text>
+<circle cx="1345.5" cy="404.5" r="6.5" fill="#3987e5"/>
+<text x="1359.5" y="410.5" font-size="17" fill="#FFFFFF" font-weight="400" text-anchor="start">Opus 5.5</text>
+<path d="M1589.3 397.0L1596.8 411.0L1581.8 411.0Z" fill="#9A9A9A"/>
+<text x="1603.3" y="410.5" font-size="17" fill="#FFFFFF" font-weight="400" text-anchor="start">Börsengang</text>
+<path d="M1677.5 423.0L1686.0 431.5L1677.5 440.0L1669.0 431.5Z" fill="#d95926"/>
+<text x="1691.5" y="437.5" font-size="17" fill="#FFFFFF" font-weight="400" text-anchor="start">Duet</text>
+<line x1="24" x2="1896" y1="538" y2="538" stroke="#333333"/>
+<text x="24.0" y="504.0" font-size="20" fill="#FFFFFF" font-weight="700" text-anchor="start">Google</text>
+<circle cx="441.9" cy="498.0" r="6.5" fill="#3987e5"/>
+<text x="455.9" y="504.0" font-size="17" fill="#FFFFFF" font-weight="400" text-anchor="start">Gemini 3.1 Pro</text>
+<rect x="611.9" y="491.5" width="13.0" height="13.0" rx="2" fill="#199e70"/>
+<text x="632.4" y="504.0" font-size="17" fill="#FFFFFF" font-weight="400" text-anchor="start">Gemma 4</text>
+<path d="M816.0 489.5L824.5 498.0L816.0 506.5L807.5 498.0Z" fill="#d95926"/>
+<text x="830.0" y="504.0" font-size="17" fill="#FFFFFF" font-weight="400" text-anchor="start">Gemini Spark</text>
+<circle cx="1433.8" cy="498.0" r="6.5" fill="#3987e5"/>
+<text x="1447.8" y="504.0" font-size="17" fill="#FFFFFF" font-weight="400" text-anchor="start">Gemini 4 Argon</text>
+<circle cx="1711.2" cy="498.0" r="6.5" fill="#3987e5"/>
+<text x="1725.2" y="504.0" font-size="17" fill="#FFFFFF" font-weight="400" text-anchor="start">Gemini Helium</text>
+<line x1="24" x2="1896" y1="618" y2="618" stroke="#333333"/>
+<text x="24.0" y="584.0" font-size="20" fill="#FFFFFF" font-weight="700" text-anchor="start">Meta · xAI</text>
+<path d="M370.5 557.0L378.0 571.0L363.0 571.0Z" fill="#9A9A9A"/>
+<text x="384.5" y="570.5" font-size="17" fill="#FFFFFF" font-weight="400" text-anchor="start">SpaceX kauft xAI</text>
+<circle cx="643.7" cy="564.5" r="6.5" fill="#3987e5"/>
+<text x="657.7" y="570.5" font-size="17" fill="#FFFFFF" font-weight="400" text-anchor="start">Muse Spark</text>
+<path d="M916.8 557.0L924.3 571.0L909.3 571.0Z" fill="#9A9A9A"/>
+<text x="930.8" y="570.5" font-size="17" fill="#FFFFFF" font-weight="400" text-anchor="start">SpaceX-Börsengang</text>
+<rect x="1158.3" y="558.0" width="13.0" height="13.0" rx="2" fill="#199e70"/>
+<text x="1178.8" y="570.5" font-size="17" fill="#FFFFFF" font-weight="400" text-anchor="start">Muse Glimmer</text>
+<circle cx="1341.3" cy="564.5" r="6.5" fill="#3987e5"/>
+<text x="1355.3" y="570.5" font-size="17" fill="#FFFFFF" font-weight="400" text-anchor="start">Grok 4.7</text>
+<rect x="1435.7" y="585.0" width="13.0" height="13.0" rx="2" fill="#199e70"/>
+<text x="1456.2" y="597.5" font-size="17" fill="#FFFFFF" font-weight="400" text-anchor="start">Muse Spark Open</text>
+<line x1="24" x2="1896" y1="698" y2="698" stroke="#333333"/>
+<text x="24.0" y="653.0" font-size="18" fill="#FFFFFF" font-weight="700" text-anchor="start">Apple · Microsoft</text>
+<text x="24.0" y="675.0" font-size="18" fill="#FFFFFF" font-weight="700" text-anchor="start">Nvidia · Amazon</text>
+<path d="M282.2 637.0L289.7 651.0L274.7 651.0Z" fill="#9A9A9A"/>
+<text x="296.2" y="650.5" font-size="17" fill="#FFFFFF" font-weight="400" text-anchor="start">Apple setzt auf Gemini</text>
+<circle cx="874.8" cy="644.5" r="6.5" fill="#3987e5"/>
+<text x="888.8" y="650.5" font-size="17" fill="#FFFFFF" font-weight="400" text-anchor="start">Microsoft MAI</text>
+<path d="M1261.5 637.0L1269.0 651.0L1254.0 651.0Z" fill="#9A9A9A"/>
+<text x="1275.5" y="650.5" font-size="17" fill="#FFFFFF" font-weight="400" text-anchor="start">Nvidia will Hugging Face</text>
+<path d="M1311.9 663.0L1320.4 671.5L1311.9 680.0L1303.4 671.5Z" fill="#d95926"/>
+<text x="1325.9" y="677.5" font-size="17" fill="#FFFFFF" font-weight="400" text-anchor="start">Siri AI (Beta)</text>
+<rect x="1633.2" y="638.0" width="13.0" height="13.0" rx="2" fill="#199e70"/>
+<text x="1653.7" y="650.5" font-size="17" fill="#FFFFFF" font-weight="400" text-anchor="start">Amazon Ergo</text>
+<line x1="24" x2="1896" y1="778" y2="778" stroke="#333333"/>
+<text x="24.0" y="744.0" font-size="20" fill="#FFFFFF" font-weight="700" text-anchor="start">DeepSeek</text>
+<rect x="702.9" y="716.5" width="16" height="16" rx="2" fill="#199e70"/><circle cx="710.9" cy="724.5" r="14" fill="none" stroke="#FFFFFF" stroke-width="2"/>
+<text x="730.9" y="730.5" font-size="17" fill="#FFFFFF" font-weight="700" text-anchor="start">DeepSeek V4</text>
+<path d="M1177.4 714.5L1187.4 724.5L1177.4 734.5L1167.4 724.5Z" fill="#d95926"/><circle cx="1177.4" cy="724.5" r="14" fill="none" stroke="#FFFFFF" stroke-width="2"/>
+<text x="1197.4" y="730.5" font-size="17" fill="#FFFFFF" font-weight="700" text-anchor="start">DeepSeek Harness</text>
+<rect x="1288.6" y="745.0" width="13.0" height="13.0" rx="2" fill="#199e70"/>
+<text x="1309.1" y="757.5" font-size="17" fill="#FFFFFF" font-weight="400" text-anchor="start">V4.1 Flash</text>
+<rect x="1687.9" y="718.0" width="13.0" height="13.0" rx="2" fill="#199e70"/>
+<text x="1708.4" y="730.5" font-size="17" fill="#FFFFFF" font-weight="400" text-anchor="start">V4.1-Update</text>
+<line x1="24" x2="1896" y1="858" y2="858" stroke="#333333"/>
+<text x="24.0" y="824.0" font-size="20" fill="#FFFFFF" font-weight="700" text-anchor="start">Weitere aus China</text>
+<rect x="406.0" y="798.0" width="13.0" height="13.0" rx="2" fill="#199e70"/>
+<text x="426.5" y="810.5" font-size="17" fill="#FFFFFF" font-weight="400" text-anchor="start">GLM-5</text>
+<rect x="1098.0" y="796.5" width="16" height="16" rx="2" fill="#199e70"/><circle cx="1106.0" cy="804.5" r="14" fill="none" stroke="#FFFFFF" stroke-width="2"/>
+<text x="1126.0" y="810.5" font-size="17" fill="#FFFFFF" font-weight="700" text-anchor="start">Kimi K3</text>
+<rect x="1511.3" y="798.0" width="13.0" height="13.0" rx="2" fill="#199e70"/>
+<text x="1531.8" y="810.5" font-size="17" fill="#FFFFFF" font-weight="400" text-anchor="start">Kimi K3.1 Pro</text>
+<rect x="1645.8" y="825.0" width="13.0" height="13.0" rx="2" fill="#199e70"/>
+<text x="1666.3" y="837.5" font-size="17" fill="#FFFFFF" font-weight="400" text-anchor="start">Qwen4</text>
+<line x1="24" x2="1896" y1="938" y2="938" stroke="#333333"/>
+<text x="24.0" y="904.0" font-size="20" fill="#FFFFFF" font-weight="700" text-anchor="start">Europa</text>
+<rect x="540.5" y="878.0" width="13.0" height="13.0" rx="2" fill="#199e70"/>
+<text x="561.0" y="890.5" font-size="17" fill="#FFFFFF" font-weight="400" text-anchor="start">Mistral Small 4</text>
+<path d="M710.9 904.0L718.4 918.0L703.4 918.0Z" fill="#9A9A9A"/>
+<text x="724.9" y="917.5" font-size="17" fill="#FFFFFF" font-weight="400" text-anchor="start">Cohere will Aleph Alpha</text>
+<path d="M1286.7 877.0L1294.2 891.0L1279.2 891.0Z" fill="#9A9A9A"/>
+<text x="1300.7" y="890.5" font-size="17" fill="#FFFFFF" font-weight="400" text-anchor="start">Mistral: 3 Mrd. €</text>
+<rect x="1494.5" y="878.0" width="13.0" height="13.0" rx="2" fill="#199e70"/>
+<text x="1515.0" y="890.5" font-size="17" fill="#FFFFFF" font-weight="400" text-anchor="start">Mistral Large 4</text>
+<rect x="1699.0" y="876.5" width="16" height="16" rx="2" fill="#199e70"/><circle cx="1707.0" cy="884.5" r="14" fill="none" stroke="#FFFFFF" stroke-width="2"/>
+<text x="1727.0" y="890.5" font-size="17" fill="#FFFFFF" font-weight="700" text-anchor="start">Mistral 5</text>
+<line x1="24" x2="1896" y1="1018" y2="1018" stroke="#333333"/>
+<text x="24.0" y="984.0" font-size="20" fill="#FFFFFF" font-weight="700" text-anchor="start">Regeln &amp; Risiken</text>
+<path d="M383.1 957.0L390.6 971.0L375.6 971.0Z" fill="#9A9A9A"/>
+<text x="397.1" y="970.5" font-size="17" fill="#FFFFFF" font-weight="400" text-anchor="start">Unsichere Agenten-Skills</text>
+<path d="M1106.0 955.5L1115.0 972.5L1097.0 972.5Z" fill="#9A9A9A"/><circle cx="1106.0" cy="964.5" r="14" fill="none" stroke="#FFFFFF" stroke-width="2"/>
+<text x="1126.0" y="970.5" font-size="17" fill="#FFFFFF" font-weight="700" text-anchor="start">EU verschiebt Hochrisiko-Regeln</text>
+<path d="M1131.2 984.0L1138.7 998.0L1123.7 998.0Z" fill="#9A9A9A"/>
+<text x="1145.2" y="997.5" font-size="17" fill="#FFFFFF" font-weight="400" text-anchor="start">Kennzeichnungspflicht</text>
+<text x="24.0" y="1044.0" font-size="16" fill="#B8B8B8" font-weight="400" text-anchor="start">Auswahl der Redaktion, nicht vollständig. Datum = Ankündigung oder Start beim Anbieter; viele Produkte kamen in Deutschland später oder noch gar nicht.</text>
+<text x="24.0" y="1066.0" font-size="16" fill="#B8B8B8" font-weight="400" text-anchor="start">Der Akademiker und der Hauptschüler · Stand 20. Dezember 2026 · Quellen in den Shownotes</text>
+</svg>

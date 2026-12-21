@@ -44,6 +44,8 @@
 - ❌ „Der AI Act ist verschoben“ → nur die **Hochrisiko-Regeln**; die Kennzeichnungspflicht gilt
 - ❌ US-Politik oder Firmenchefs bewerten; Privates über Jensen Huang bleibt draußen
 - ❌ „Destatis 37 %, Bitkom 11 %“ in einem Satz → **unterschiedliche Umfragen und Grundgesamtheiten** (Kap. 4)
+- ❌ „Bei Anthropic arbeiten 10-mal so viele Agenten wie Menschen“ → rund **8 zu 1** (43.000 zu 5.300, Oktober 2026), und es ist eine **Selbstauskunft**
+- ❌ „Agenten haben bei Anthropic Mitarbeiter ersetzt“ → das Papier misst **Arbeit**, nicht Stellen
 - ❌ Untergangs- oder Paradiesdatum („KI bringt uns bis 2030 um“, „ab 2027 muss keiner mehr arbeiten“) als Tatsache → nur als **Position** zitieren, nicht als Prognose; keine Jobzahlen für 2027 ohne geprüfte Quelle
 
 ---
@@ -220,7 +222,7 @@
 
 > **Überleitung (Martin):** „Das ist der Kalender. Aber wohin fährt der Zug?“
 
-### Schritt 2: Drei Szenarien (~6 Min., je ca. 2 Min.)
+### Schritt 2: Drei Szenarien (~5 Min.)
 
 > Nur Fakten verwenden, die in dieser Folge schon belegt sind. Keine neuen Zahlen auf Zuruf.
 
@@ -235,7 +237,32 @@
 - **Martin** übernimmt die Dystopie und die Utopie, jeweils aus Sicht von Bewerbern und Beschäftigten: „Was heißt das für meinen nächsten Job?“
 - **Dennis** legt danach das Durchwursteln daneben und sagt bei jeder Zuspitzung, was davon belegt ist
 
-### Schritt 3: Die vier Hebel, die die Richtung entscheiden (~4 Min.)
+### Schritt 3: Der Beleg aus dem Labor, mittendrin (~3 Min., Dennis) ⭐
+
+> Nach den Szenarien, vor den Hebeln. **Martin fragt:** „Das sind alles Szenarien. Gibt es irgendwo schon eine Firma, die so arbeitet?“
+
+**Was Anthropic am 15.12. selbst veröffentlicht hat** *[Angabe der Firma, Anthropic Institute, „Evidence from scaling agents at Anthropic“; Zahlen vor der Aufnahme an der Originalseite gegenlesen]*
+- Im **Oktober 2026** liefen auf der meistgenutzten internen Plattform rund **43.000 Agenten gleichzeitig**, bei rund **5.300 Beschäftigten**. Das sind etwa **8 Agenten pro Mensch**, nicht 10
+- Im August waren es noch rund **30.000**
+- Der Anteil der Agentenarbeit an Aufgaben, für die ein Mensch **mindestens eine Arbeitswoche** bräuchte, stieg von rund **4 %** im März auf rund **70 %** im Oktober
+- Größere Agenten-Teams werden vor allem **schneller fertig**, nicht unbedingt besser. Wie stark das wirkt, hängt von der Aufgabe ab
+- Nicht nur Software: In einem Test zur Entwicklung von Antikörpern erreichte ein Team aus 100 Agenten dieselbe vorhergesagte Qualität wie ein Team aus 10 in etwa der Hälfte der Zeit
+
+**Die Kehrseite, gleich mitsagen** *[Bericht, Fachmedien zum selben Papier]*
+- Ein Agenten-Team stellte an einem einzigen Tag **61.435 Freigabe-Anfragen** an ein anderes. Agenten erzeugen also auch Bürokratie
+- Rund **ein Drittel** der Agenten-Ausgabe ging im Oktober in das Prüfen eigener oder fremder Arbeit
+- Die Autoren schreiben selbst: Wie viel der Beschleunigung wirklich an den Agenten liegt, ist schwer zu beweisen, und die Menge an Nachrichten und Code **überzeichnet** den Produktivitätsgewinn *[belegt laut Originalseite, Wortlaut prüfen]*
+
+**Einordnung für die Szenarien** *[Einordnung]*
+- Das ist der Blick in die Werkstatt einer Firma, die KI baut und selbst am meisten davon versteht. Sie ist **kein Durchschnittsbetrieb**, eher eine Vorschau
+- Es stützt die Richtung „Agenten übernehmen ganze Arbeitswochen“, aber nicht automatisch die Dystopie: Gemessen wird Arbeit, nicht wie viele Menschen wegfallen
+
+> **Dennis:** „Bei Anthropic kommen auf einen Menschen acht Agenten. Der Mensch verschwindet nicht, er wird zum Chef eines kleinen Teams. Die Frage für 2027 ist, ob das in normalen Firmen genauso läuft und wer dann die Teams führen darf.“
+> **Martin:** „Und wer kontrolliert die 61.000 Anfragen? Da entsteht vielleicht gerade ein neuer Beruf.“
+
+> ⚠️ **Neutralität:** Das ist eine Selbstauskunft des Unternehmens, dessen Produkt wir für die Recherche genutzt haben. So auch sagen. Keine Zahl als unabhängige Messung verkaufen.
+
+### Schritt 4: Die vier Hebel, die die Richtung entscheiden (~3 Min.)
 
 | Hebel | Frage | Impuls Dennis | Impuls Martin |
 |---|---|---|---|
@@ -246,7 +273,7 @@
 
 > 💡 **Der Blick zurück, ohne Zahlen** *[Einordnung]*: Eisenbahn, Strom und Internet haben jeweils beides gebracht, Wohlstand und Verwerfungen. Ob es für die Breite gut ausging, entschieden am Ende Bildung, Regeln und Verteilung, nicht die Technik selbst.
 
-### Schritt 4: „Bringt uns die KI um?“ sauber sortieren (~1 Min., Dennis)
+### Schritt 5: „Bringt uns die KI um?“ sauber sortieren (~1 Min., Dennis)
 Drei Arten von Risiko auseinanderhalten:
 1. **Missbrauch durch Menschen:** Hacking, Deepfakes, Betrug. Gibt es heute schon, deshalb die Kennzeichnungspflicht
 2. **Fehler von Agenten:** Datenbank gelöscht, Einbruch beim Test (Kap. 4, Hook). Gibt es heute schon, deshalb die drei Sicherheitsregeln
@@ -254,7 +281,7 @@ Drei Arten von Risiko auseinanderhalten:
 
 > **Dennis:** „Die ersten beiden Risiken sind heute schon real und lösbar. Über das dritte streitet die Wissenschaft. Wer euch ein Datum nennt, weiß mehr als die Forschung.“
 
-### Schritt 5: Wo steht ihr? (~1 Min.)
+### Schritt 6: Wo steht ihr? (~1 Min.)
 - Beide verorten sich auf einer Skala von **1 (Dystopie)** bis **10 (Utopie)** für Ende 2027
 - Dazu jeder **ein Zeichen**, das ihm 2027 unrecht geben würde
 - Das ist zugleich die Brücke zu den Wetten im Outro
@@ -276,7 +303,7 @@ Drei Arten von Risiko auseinanderhalten:
 
 ## 10. Wenn die Zeit knapp wird
 
-Zuerst kürzen: Harness-Messung in Akt 3 → Geld-Satz in Akt 4 → in Kapitel 6 Schritt 1 auf zwei Termine → Schritt 4 auf den Dennis-Satz.
+Zuerst kürzen: Harness-Messung in Akt 3 → Geld-Satz in Akt 4 → in Kapitel 6 Schritt 1 auf zwei Termine → Schritt 5 auf den Dennis-Satz → Schritt 3 auf „8 zu 1“ plus die 61.435 Anfragen.
 **Nie streichen:** Hook, „Hatten wir recht?“, 62 gegen 43, Deutschland-Check, die drei Szenarien und die Skala in Kapitel 6.
 
 ---
@@ -304,6 +331,7 @@ Zuerst kürzen: Harness-Messung in Akt 3 → Geld-Satz in Akt 4 → in Kapitel 6
 - [ ] Cohere und Aleph Alpha: Übernahme abgeschlossen?
 - [ ] Termine des AI Act am Amtsblatt-Text prüfen (Verordnung (EU) 2026/1744; EUR-Lex war bei der Recherche nicht abrufbar)
 - [ ] Eigene Beispiele aus 2026 festlegen: Dennis (Hochschule, Agenten in Unternehmen), Martin (Recruiting)
+- [ ] **Kapitel 6, Schritt 3:** Zahlen auf https://www.anthropic.com/institute/scaling-agents gegenlesen (43.000 / 5.300 / 30.000 / 4 → 70 % / Antikörper-Test) und den Wortlaut zur Überzeichnung prüfen. 61.435 und „ein Drittel“ stammen aus Fachmedien, im Original suchen
 - [ ] **Kapitel 6:** Rollen absprechen (Martin spitzt zu, Dennis wägt ab) und die eigene Zahl auf der Skala nicht vorher verraten
 
 ---
@@ -328,7 +356,7 @@ Zuerst kürzen: Harness-Messung in Akt 3 → Geld-Satz in Akt 4 → in Kapitel 6
 
 - **Grafik:** neu erzeugen mit `python3 werkzeuge/ki_zeitstrahl_2026.py`. Für die vier Akte jeweils auf den Bereich zoomen
 - **Zweite Einblendung:** Tabelle Deutschland-Check
-- **Shorts:** Hook („Die KI hat beim Test geschummelt“) · Harness in 20 Sekunden (Motor und Auto) · Deutschland-Check · „Bringt uns die KI um?“ (Schritt 4 in Kapitel 6) · die Skala von 1 bis 10
+- **Shorts:** Hook („Die KI hat beim Test geschummelt“) · Harness in 20 Sekunden (Motor und Auto) · Deutschland-Check · „Bringt uns die KI um?“ (Schritt 5 in Kapitel 6) · „8 Agenten pro Mensch“ (Schritt 3) · die Skala von 1 bis 10
 - **Blog-Post:** Grafik plus „Hatten wir recht?“-Tabelle, erst nach dem Video
 
 ---
@@ -389,3 +417,8 @@ Zuerst kürzen: Harness-Messung in Akt 3 → Geld-Satz in Akt 4 → in Kapitel 6
 - Deutsches KI-Gesetz (KI-MIG): https://www.gesetze-im-internet.de/ki-mig/BJNR0DF0B0026.html
 - CNBC, Börsengang Anthropic (18.11.): https://www.cnbc.com/2026/11/18/anthropic-ipo-ai-offering-price.html
 - CNBC, Cohere und Aleph Alpha (24.04.): https://www.cnbc.com/2026/04/24/cohere-aleph-alpha-germany-ai-europe-expansion.html
+
+**Ausblick 2027 (Kapitel 6)**
+- Anthropic Institute, Evidence from scaling agents at Anthropic (15.12.2026): https://www.anthropic.com/institute/scaling-agents
+- Tom's Hardware, Agenten und Beschäftigte 8 zu 1: https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-agents-at-anthropic-now-outnumber-employees-8-to-1-companys-43-000-agent-workforce-finishes-multi-year-projects-in-months-and-generates-99-percent-of-internal-messages
+- MLQ, 61.435 Freigabe-Anfragen: https://mlq.ai/news/anthropic-says-43000-claude-agents-now-run-at-once-versus-5300-staff/

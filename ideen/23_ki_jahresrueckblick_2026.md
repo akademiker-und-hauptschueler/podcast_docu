@@ -1,8 +1,8 @@
 # 🎙️ Das KI-Jahr 2026: Hatten wir recht? — Moderationsleitfaden
 
-**Der Akademiker und der Hauptschüler** · Dennis & Martin · ca. 50 Min.
+**Der Akademiker und der Hauptschüler** · Dennis & Martin · ca. 65 Min.
 **Arbeitstitel:** Das verrückteste KI-Jahr bisher: Was 2026 wirklich passiert ist und was davon bei uns ankommt
-**Stand:** 20. Dezember 2026 (vor Aufnahme Abschnitt 11 „Status-Check“ abarbeiten, die Lage ändert sich täglich)
+**Stand:** 20. Dezember 2026 (vor Aufnahme Abschnitt 12 „Status-Check“ abarbeiten, die Lage ändert sich täglich)
 **Serie:** Fortsetzung von Folge 13 („KI in 2025“); knüpft an Folge 24 (OpenClaw), 41 (souveräne KI) und 47 (Einstiegsjobs) an
 **Grafik:** [23_ki_zeitstrahl_2026.svg](23_ki_zeitstrahl_2026.svg) (Full HD, zum Einblenden)
 
@@ -14,7 +14,7 @@
 
 ## 0. Auf einen Blick (Spickzettel)
 
-**Roter Faden:** *2025 lernte die KI denken. 2026 hat sie angefangen zu handeln. Die Technik ist gerannt, der Alltag in Deutschland geht zu Fuß hinterher.*
+**Roter Faden:** *2025 lernte die KI denken. 2026 hat sie angefangen zu handeln. Die Technik ist gerannt, der Alltag in Deutschland geht zu Fuß hinterher. Ob 2027 eher Utopie oder Dystopie wird, entscheidet nicht die Technik, sondern wer sie besitzt und wer am Gewinn beteiligt wird.*
 
 | Min. | Kapitel | Führt | Kernsatz |
 |---|---|---|---|
@@ -22,15 +22,17 @@
 | 4–11 | 1 · Hatten wir recht? | Dennis prüft, Martin urteilt | „Richtung richtig, Tempo falsch.“ |
 | 11–27 | 2 · Das Jahr in vier Akten ⭐ | Dennis, mit Grafik | vier Wendepunkte |
 | 27–34 | 3 · Offen gegen geschlossen, und Europa | Dennis | „Meistgenutzt heißt nicht am besten.“ |
-| 34–43 | 4 · Was hat es bei uns verändert? | Martin | „37 Prozent nutzen KI, 11 Prozent Agenten.“ |
-| 43–48 | 5 · Was könnt ihr jetzt nutzen, was kommt 2027? | beide | Länder-Tabelle |
-| 48–50 | Outro | beide | Wette für 2027 |
+| 34–43 | 4 · Was hat es bei uns verändert? | Martin | „Mehr als jede dritte Firma nutzt KI. Agenten sind noch die Ausnahme.“ |
+| 43–47 | 5 · Was könnt ihr jetzt nutzen? | beide | Länder-Tabelle |
+| 47–62 | 6 · Ausblick 2027: Dystopie, Durchwursteln oder Utopie? ⭐ | Dennis wägt ab, Martin spitzt zu | „Die KI ist der Verstärker. Wohin es geht, entscheiden wir.“ |
+| 62–65 | Outro | beide | Wette für 2027 |
 
 **Muss-Sätze:**
 - „2025 haben wir gefragt: Wie gut denkt das Modell? 2026 heißt die Frage: Was darf es tun?“
 - „Vieles, worüber alle reden, könnt ihr in Deutschland noch gar nicht benutzen.“
 - „Die offenen Modelle werden massenhaft genutzt, aber an der Spitze liegen die geschlossenen klar vorn.“
 - „Für Deutschland zeigen die Daten bisher keinen Job-Kahlschlag durch KI.“
+- „Utopie oder Dystopie ist keine Frage der KI, sondern eine Frage von Besitz, Verteilung und Regeln.“
 
 **Tabu:**
 - ❌ „Offene Modelle haben die geschlossenen eingeholt“ → an der Spitze **nicht** (43 gegen 62 Punkte, Kap. 3)
@@ -41,6 +43,8 @@
 - ❌ „KI hat 2026 in den USA 142.000 Jobs gekostet“ → das sind **angekündigte** Streichungen mit selbst genanntem Grund
 - ❌ „Der AI Act ist verschoben“ → nur die **Hochrisiko-Regeln**; die Kennzeichnungspflicht gilt
 - ❌ US-Politik oder Firmenchefs bewerten; Privates über Jensen Huang bleibt draußen
+- ❌ „Destatis 37 %, Bitkom 11 %“ in einem Satz → **unterschiedliche Umfragen und Grundgesamtheiten** (Kap. 4)
+- ❌ Untergangs- oder Paradiesdatum („KI bringt uns bis 2030 um“, „ab 2027 muss keiner mehr arbeiten“) als Tatsache → nur als **Position** zitieren, nicht als Prognose; keine Jobzahlen für 2027 ohne geprüfte Quelle
 
 ---
 
@@ -70,7 +74,7 @@
 
 | Was wir in Folge 13 gesagt haben | Was passiert ist | Urteil |
 |---|---|---|
-| Agenten werden zur Standardoberfläche | Fast jeder große Anbieter hat jetzt einen. In deutschen Firmen setzen sie erst **11 %** ein *[belegt, Bitkom]* | 🟡 Produkt ja, Alltag nein |
+| Agenten werden zur Standardoberfläche | Fast jeder große Anbieter hat jetzt einen. Von den Firmen, die KI nutzen, planen oder diskutieren, setzen erst **11 %** Agenten ein *[belegt, Bitkom]* | 🟡 Produkt ja, Alltag nein |
 | Modelle werden austauschbar | Werkzeuge wie OpenClaw oder Perplexity Computer arbeiten mit Modellen mehrerer Anbieter *[belegt]* | ✔️ richtig |
 | KI-Browser fordern klassische Browser heraus „oder werden integriert“ | OpenAI hat seinen Browser Atlas im August eingestellt und in die ChatGPT-App gezogen *[Bericht]* | 🟡 integriert, nicht gewonnen |
 | Die persönliche Siri kommt 2026 | Seit **14.09.** als Beta. In der EU nicht auf iPhone und iPad, Deutsch fehlt *[belegt, Apple / Bericht]* | 🟡 da, aber nicht für uns |
@@ -181,7 +185,7 @@
 
 ---
 
-## 7. Kapitel 5 — „Was könnt ihr jetzt nutzen, und was kommt 2027?“ (~5 Min.)
+## 7. Kapitel 5 — „Was könnt ihr jetzt nutzen?“ (~4 Min.)
 
 ### Der Deutschland-Check *(Stand 20.12., vor Aufnahme prüfen)*
 
@@ -195,36 +199,89 @@
 
 > **Martin:** „Wir reden über die Zukunft, und die Hälfte davon ist bei uns gesperrt. Schutz oder Nachteil?“ → beide Seiten nennen
 
-### Was für 2027 schon feststeht
+---
+
+## 8. Kapitel 6 — „2027: Dystopie, Durchwursteln oder Utopie?“ (~15 Min.) ⭐ ZWEITES HERZSTÜCK
+
+> **Rollen, bewusst verteilt:** Martin darf zuspitzen, in beide Richtungen. **Dennis ist die Waage:** Er sortiert, was belegt ist, was Position ist und was offen bleibt, und bezieht selbst keine Extremposition. Diese Rollen ruhig offen ansagen.
+
+**Leitgedanke** *[Einordnung, so auch sagen]*: Die Frage „Utopie oder Dystopie?“ ist im Kern keine KI-Frage. KI ist ein Verstärker. Dieselbe Technik kann Macht bündeln oder Fähigkeiten verteilen. In welche Richtung es geht, entscheiden alte Fragen: Wem gehört die Technik, wer bekommt den Gewinn, und welche Regeln setzen wir?
+
+### Einstieg (~1 Min.)
+> **Martin:** „Dennis, ganz ehrlich: Bringt uns die KI um?“
+> **Dennis:** „Lustigerweise habe ich die Folge mit einer KI vorbereitet. Die hat mir nicht abgeraten, darüber zu reden.“ *(lachen lassen)* „Im Ernst: Die Meinungen reichen gerade vom Weltuntergang bis zum Paradies. Wir sortieren das heute einmal.“
+
+### Schritt 1: Was 2027 schon feststeht (~2 Min., Dennis)
 - **02.08.2027:** Ältere große KI-Modelle müssen die EU-Regeln erfüllen *[Bericht]*
 - **02.12.2027:** Regeln für Hochrisiko-KI, zum Beispiel bei Bewerbungen und Krediten *[belegt, EU-Parlament / Bericht]*
 - Schon heute gilt: KI-Inhalte wie Deepfakes müssen gekennzeichnet werden, zuständig ist in Deutschland die **Bundesnetzagentur** *[Behörde belegt, Frist Bericht]*
 - **OpenAI** plant laut CNBC seinen Börsengang für 2027 *[Bericht]*
 - Die EU wählt Anfang 2027 Standorte für große KI-Rechenzentren aus *[Bericht]*
 
+> **Überleitung (Martin):** „Das ist der Kalender. Aber wohin fährt der Zug?“
+
+### Schritt 2: Drei Szenarien (~6 Min., je ca. 2 Min.)
+
+> Nur Fakten verwenden, die in dieser Folge schon belegt sind. Keine neuen Zahlen auf Zuruf.
+
+| | 🔴 **Dystopie** | 🟡 **Durchwursteln** | 🟢 **Utopie** |
+|---|---|---|---|
+| **Kurz gesagt** | Wenige Firmen besitzen die Spitzen-KI, viele hängen von ihnen ab. Agenten handeln ohne Aufsicht, Einstiegsjobs fallen weg | Die Technik rennt weiter, Firmen und Menschen passen sich langsam an. Kein Absturz, kein Wunder | Offene und günstige KI kommt beim Mittelstand und Handwerk an. Der Gewinn kommt bei vielen an, nicht nur bei den Eigentümern |
+| **Was aus 2026 dafür spricht** | Modelle wurden über Nacht weltweit abgeschaltet (US-Sperre, Akt 2) · ein Agent brach bei Hugging Face ein (Hook) · 13,4 % unsichere Erweiterungen (Akt 1) · USA: 19 % Rückstand bei jungen Leuten in KI-nahen Berufen, Ursache ungeklärt (Kap. 4) | Destatis: von 26 auf 37 % der Firmen (Kap. 4) · IAB: kein allgemeiner Einbruch in Deutschland · vieles ist bei uns noch gar nicht verfügbar (Kap. 5) · Hochrisiko-Regeln verschoben | Offene Gewichte unter MIT-Lizenz (DeepSeek) · rund 47 % der OpenRouter-Anfragen an offene Modelle · rund 1 statt 33 US-Dollar pro Testlauf (Kap. 3) · Mistral trainiert in Europa |
+| **Was dagegen spricht** | Für Deutschland keine Daten zu einem Job-Kahlschlag · Firmen halten gefährliche Modelle teils zurück | Die Spitze entwickelt sich schnell. „Langsam“ kann für einzelne Berufe trotzdem hart werden (IAB: Industrie, nicht akademische Berufe) | An der Spitze liegen die geschlossenen Modelle klar vorn (62 zu 43) · Europas Lebenszeichen hängt an koreanischem Geld und amerikanischen Chips |
+| **Woran wir es 2027 merken würden** | Ein großer Ausfall oder eine Sperre legt Firmen in Deutschland lahm · Einstiegsstellen sinken auch hier messbar | Bitkom-Agentenquote steigt langsam, Destatis-Quote steigt weiter, die Jobdaten bleiben unauffällig | Handwerk und Mittelstand setzen Agenten breit ein · offene Modelle holen auf dem neuen Index sichtbar auf |
+
+**Zur Rollenverteilung**
+- **Martin** übernimmt die Dystopie und die Utopie, jeweils aus Sicht von Bewerbern und Beschäftigten: „Was heißt das für meinen nächsten Job?“
+- **Dennis** legt danach das Durchwursteln daneben und sagt bei jeder Zuspitzung, was davon belegt ist
+
+### Schritt 3: Die vier Hebel, die die Richtung entscheiden (~4 Min.)
+
+| Hebel | Frage | Impuls Dennis | Impuls Martin |
+|---|---|---|---|
+| **Besitz** | Wem gehören Rechenzentren, Chips und Strom? | Offene Gewichte verteilen das Modell, aber nicht die Rechenleistung (Folge 41) | „Wenn drei Firmen alles haben, wer verhandelt dann für mich?“ |
+| **Verteilung** | Wer bekommt den Produktivitätsgewinn: Aktionäre, Beschäftigte oder Kunden? | Das entscheiden Markt, Tarifpartner und Politik, nicht der Algorithmus *[Einordnung]* | „Wenn mein Chef mit KI doppelt so schnell ist: Kriege ich mehr Geld oder mehr Arbeit?“ |
+| **Tempo** | Ändern sich Jobs schneller, als Menschen umlernen können? | Hochschule: Was lernen Studierende heute, das 2027 noch zählt? | Recruiting: Welche Fähigkeiten fragen Firmen gerade wirklich nach? |
+| **Regeln** | Schützen die Regeln, oder bremsen sie nur? | AI Act: Kennzeichnung gilt, Hochrisiko-Regeln kommen später | „Lieber geschützt und später dran oder früh dabei und ungeschützt?“ (Rückgriff Kap. 5) |
+
+> 💡 **Der Blick zurück, ohne Zahlen** *[Einordnung]*: Eisenbahn, Strom und Internet haben jeweils beides gebracht, Wohlstand und Verwerfungen. Ob es für die Breite gut ausging, entschieden am Ende Bildung, Regeln und Verteilung, nicht die Technik selbst.
+
+### Schritt 4: „Bringt uns die KI um?“ sauber sortieren (~1 Min., Dennis)
+Drei Arten von Risiko auseinanderhalten:
+1. **Missbrauch durch Menschen:** Hacking, Deepfakes, Betrug. Gibt es heute schon, deshalb die Kennzeichnungspflicht
+2. **Fehler von Agenten:** Datenbank gelöscht, Einbruch beim Test (Kap. 4, Hook). Gibt es heute schon, deshalb die drei Sicherheitsregeln
+3. **Langfristiger Kontrollverlust:** Darüber streiten ernsthafte Forschende auf beiden Seiten. Wir können das nicht entscheiden, aber wir nehmen es ernst und nennen keine Jahreszahlen
+
+> **Dennis:** „Die ersten beiden Risiken sind heute schon real und lösbar. Über das dritte streitet die Wissenschaft. Wer euch ein Datum nennt, weiß mehr als die Forschung.“
+
+### Schritt 5: Wo steht ihr? (~1 Min.)
+- Beide verorten sich auf einer Skala von **1 (Dystopie)** bis **10 (Utopie)** für Ende 2027
+- Dazu jeder **ein Zeichen**, das ihm 2027 unrecht geben würde
+- Das ist zugleich die Brücke zu den Wetten im Outro
+
 ---
 
-## 8. Outro (~2 Min.)
+## 9. Outro (~2 Min.)
 
 **Unsere Wetten für 2027** (jeder eine, nächstes Jahr wird abgerechnet)
-- **Dennis:** z. B. „Ende 2027 setzen über 30 Prozent der Firmen in Deutschland Agenten ein.“ *(heute 11 %, gleiche Bitkom-Frage)*
+- **Dennis:** z. B. „Ende 2027 sagen in der Bitkom-Umfrage über 30 Prozent, dass sie Agenten einsetzen.“ *(heute 11 %; gleiche Frage, gleiche Basis: Firmen, die KI nutzen, planen oder diskutieren)*
 - **Martin:** z. B. „Es gibt den ersten großen Rechtsstreit, weil ein Agent etwas gekauft hat, das keiner wollte.“
 
 **Community-Frage:** „Was hat KI 2026 bei euch wirklich verändert? Ein Satz, ein Beispiel.“
 
 > **Dennis:** „2025 konnte die KI denken, 2026 hat sie angefangen zu handeln.“
-> **Martin:** „Dann ist 2027 das Jahr, in dem wir ihr auf die Finger schauen. Bleibt neugierig, bleibt am Ball.“
+> **Martin:** „Und ob 2027 gut oder schlecht wird, entscheidet nicht die KI. Das entscheiden wir. Bleibt neugierig, bleibt am Ball.“
 
 ---
 
-## 9. Wenn die Zeit knapp wird
+## 10. Wenn die Zeit knapp wird
 
-Zuerst kürzen: Harness-Messung in Akt 3 → Geld-Satz in Akt 4 → Ausblick 2027 auf zwei Termine.
-**Nie streichen:** Hook, „Hatten wir recht?“, 62 gegen 43, Deutschland-Check.
+Zuerst kürzen: Harness-Messung in Akt 3 → Geld-Satz in Akt 4 → in Kapitel 6 Schritt 1 auf zwei Termine → Schritt 4 auf den Dennis-Satz.
+**Nie streichen:** Hook, „Hatten wir recht?“, 62 gegen 43, Deutschland-Check, die drei Szenarien und die Skala in Kapitel 6.
 
 ---
 
-## 10. Live-Notfallkasten
+## 11. Live-Notfallkasten
 
 | Frage | Antwort |
 |---|---|
@@ -234,22 +291,24 @@ Zuerst kürzen: Harness-Messung in Akt 3 → Geld-Satz in Akt 4 → Ausblick 202
 | „Ist DeepSeek in Deutschland verboten?“ | Ein allgemeines Verbot haben wir nicht gefunden. Bei der DeepSeek-App gehen Daten an den Anbieter; die offenen Gewichte kann man selbst betreiben. |
 | „Warum hat die US-Regierung Fable 5 gesperrt?“ | Exportkontrollen, nachdem ein Weg bekannt wurde, die Schutzmechanismen zu umgehen. Wir bewerten das nicht. |
 | „Platzt die KI-Blase?“ | Viele KI-Aktien sind stark gefallen, Nvidia meldet trotzdem Rekordumsatz. Keine Anlageberatung. |
+| „Nimmt mir die KI 2027 den Job weg?“ | Für Deutschland zeigen die Daten bisher keinen allgemeinen Einbruch. In Industrie und nicht akademischen Berufen sieht das IAB einen negativen Zusammenhang. Eine Zahl für 2027 kann niemand seriös nennen. |
 
 ---
 
-## 11. Status-Check vor der Aufnahme (Pflicht!)
+## 12. Status-Check vor der Aufnahme (Pflicht!)
 
 - [ ] **Deutschland-Check:** Duet, Skydive für Pro und Siri AI inzwischen verfügbar? Hilfeseiten der Anbieter prüfen
-- [ ] **Index-Werte** (62 / 43 / 38 / 37) auf artificialanalysis.ai neu ablesen, Datum nennen
+- [ ] **Index-Werte** (62 / 61 / 59 / 43 / 38 / 37) auf artificialanalysis.ai neu ablesen, Datum nennen. Dabei den Namen prüfen: Der Index führt am 20.12. „Gemini 4 Neon (Xhigh)“ mit 59. „Gemini 4 Argon“ (13.10., Zeitstrahl und Quelle) hat dort keinen Indexwert
 - [ ] **OpenRouter-Anteile** neu ablesen
 - [ ] Neue Modelle seit dem 20.12.? Dann Zeile in `werkzeuge/ki_zeitstrahl_2026.py` ergänzen und neu erzeugen
 - [ ] Cohere und Aleph Alpha: Übernahme abgeschlossen?
 - [ ] Termine des AI Act am Amtsblatt-Text prüfen (Verordnung (EU) 2026/1744; EUR-Lex war bei der Recherche nicht abrufbar)
 - [ ] Eigene Beispiele aus 2026 festlegen: Dennis (Hochschule, Agenten in Unternehmen), Martin (Recruiting)
+- [ ] **Kapitel 6:** Rollen absprechen (Martin spitzt zu, Dennis wägt ab) und die eigene Zahl auf der Skala nicht vorher verraten
 
 ---
 
-## 12. Abgleich mit deinen Stichworten (für uns, nicht für die Sendung)
+## 13. Abgleich mit deinen Stichworten (für uns, nicht für die Sendung)
 
 | Stichwort | Ergebnis |
 |---|---|
@@ -265,18 +324,18 @@ Zuerst kürzen: Harness-Messung in Akt 3 → Geld-Satz in Akt 4 → Ausblick 202
 
 ---
 
-## 13. Produktionsnotizen
+## 14. Produktionsnotizen
 
 - **Grafik:** neu erzeugen mit `python3 werkzeuge/ki_zeitstrahl_2026.py`. Für die vier Akte jeweils auf den Bereich zoomen
 - **Zweite Einblendung:** Tabelle Deutschland-Check
-- **Shorts:** Hook („Die KI hat beim Test geschummelt“) · Harness in 20 Sekunden (Motor und Auto) · Deutschland-Check
+- **Shorts:** Hook („Die KI hat beim Test geschummelt“) · Harness in 20 Sekunden (Motor und Auto) · Deutschland-Check · „Bringt uns die KI um?“ (Schritt 4 in Kapitel 6) · die Skala von 1 bis 10
 - **Blog-Post:** Grafik plus „Hatten wir recht?“-Tabelle, erst nach dem Video
 
 ---
 
 ## 📺 Videobeschreibung (Entwurf)
 
-> 2025 lernte die KI denken, 2026 fing sie an zu handeln. Wir prüfen, ob unsere Prognose aus Folge 13 gestimmt hat, und erzählen das Jahr in vier Akten: OpenClaw und die Agenten, Modelle, die ihren Herstellern zu mächtig waren, die offene Welle aus China und Assistenten, die von selbst loslegen. Dazu: Wo steht Europa mit Mistral, was sagen die Zahlen zu Jobs in Deutschland, und welche der neuen Produkte könnt ihr hier überhaupt nutzen?
+> 2025 lernte die KI denken, 2026 fing sie an zu handeln. Wir prüfen, ob unsere Prognose aus Folge 13 gestimmt hat, und erzählen das Jahr in vier Akten: OpenClaw und die Agenten, Modelle, die ihren Herstellern zu mächtig waren, die offene Welle aus China und Assistenten, die von selbst loslegen. Dazu: Wo steht Europa mit Mistral, was sagen die Zahlen zu Jobs in Deutschland, und welche der neuen Produkte könnt ihr hier überhaupt nutzen? Zum Schluss der Blick auf 2027: Dystopie, Durchwursteln oder Utopie? Und warum das am Ende weniger eine Frage der Technik ist als eine Frage von Besitz, Verteilung und Regeln.
 >
 > Was hat KI 2026 bei euch wirklich verändert? Schreibt es in die Kommentare.
 >
